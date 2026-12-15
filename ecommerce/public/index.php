@@ -1,6 +1,8 @@
 <?php
 // public/index.php
 require __DIR__ . '/../vendor/autoload.php';
+require __DIR__ . '/../app/route.php';
+
 Flight::set('flight.views.path', __DIR__ . '/../app/views');
 TD E-commerce FlightPHP | page 1Flight::register('db', 'PDO', ['sqlite:' . __DIR__ . '/../data/shop.db'], function
 ($pdo) {
