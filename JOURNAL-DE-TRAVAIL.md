@@ -36,7 +36,7 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 |---|---|---|---|---|---|
 | 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` |FETRA |Michael |terminé | tout dossier|
 | 1 | Table `categorie`, menu issu de la base | Michael | FETRA | termine | ajout table categorie et mise a jour de journal |
-| 2 | Table `produit`, liste des produits d'une catégorie | | | | |
+| 2 | Table `produit`, liste des produits d'une catégorie | Michael | FETRA | termine | produits |
 | 3 | Fiche produit | | | | |
 | 4 | Backoffice : ajout et liste | | | | |
 | 5 | Backoffice : modification | | | | |
